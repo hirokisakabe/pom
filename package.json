@@ -21,17 +21,17 @@
     }
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^0.7.0",
-    "@changesets/cli": "^2.31.1",
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
     "@eslint/js": "^10.0.1",
     "@typescript/native": "npm:typescript@7.0.2",
-    "eslint": "^10.7.0",
-    "globals": "^17.7.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "jiti": "^2.7.0",
-    "knip": "^6.27.0",
-    "prettier": "3.9.5",
+    "knip": "^6.55.0",
+    "prettier": "3.10.2",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "^8.64.0",
-    "vitest": "^4.1.11"
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
   }
 }
